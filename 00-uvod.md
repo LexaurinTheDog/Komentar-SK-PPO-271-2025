@@ -43,4 +43,4 @@ Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a over
 
 ## Licencia a výhrada
 
-Komentár je licencovaný pod **Apache License 2.0**. Výkladový text © 2026 Vojtěch Říha. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti, a nie je právnou radou. Ďalšie komentáre: https://github.com/LexaurinTheDog
+Komentár je licencovaný pod **Apache License 2.0**. Výkladový text © 2026 Vojtěch Říha. Komentár je poskytovaný „tak, ako je“, bez záruky správnosti či úplnosti, a nie je právnou radou. Ďalšie komentáre: https://github.com/LexaurinTheDog
